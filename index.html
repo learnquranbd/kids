@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>খেলি আর শিখি — Kids Play &amp; Learn (বাংলা + English)</title>
+<meta name="description" content="শিশুদের জন্য বাংলা-ইংরেজি শেখার খেলা: ব্রেইন গেম, ধাঁধা, সহজ অংক, অংকের কুইজ ও শেখার টিপস।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;700&family=Hind+Siliguri:wght@400;500;600;700&family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-lang="both">
+
+<div class="layout">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="logo">🧒🎈</div>
+      <h1>খেলি আর শিখি</h1>
+      <p>Play &amp; Learn · ছোটদের মজার শেখা</p>
+    </div>
+    <div class="star-box" id="starBox">⭐ <b id="starCount">0</b> <span class="bn">তারা</span><span class="en">stars</span></div>
+    <nav id="nav"><!-- built by app.js from the module registry --></nav>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <button id="menuBtn" aria-label="Menu">☰</button>
+      <div class="title" id="pageTitle"></div>
+      <span class="top-stars">⭐ <span id="starCountTop">0</span></span>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="bn">বাংলা</button>
+        <button data-lang="en">English</button>
+        <button data-lang="both">দুটোই</button>
+      </div>
+    </div>
+    <div id="content"></div>
+  </main>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- Core first, then modules. To add a module: create modules/xyz.js that calls Kids.register(...) and add a script tag here. -->
+<script src="app.js"></script>
+<script src="modules/home.js"></script>
+<script src="modules/brain-games.js"></script>
+<script src="modules/dhadha.js"></script>
+<script src="modules/easy-math.js"></script>
+<script src="modules/math-quiz.js"></script>
+<script src="modules/tips.js"></script>
+</body>
+</html>
